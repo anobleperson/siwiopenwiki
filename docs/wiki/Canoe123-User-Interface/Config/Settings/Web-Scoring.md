@@ -1,0 +1,2 @@
+![image.png](../../../../attachments/image-573cacf7-31f1-4e80-9ad7-17a1c376d02e.png)
+Web scoring is at the moment not supported, as the feature needs a webserver running in internet for data exchange with the local canoe123. As this feature was not used the costs for maintaining this server were cut.
