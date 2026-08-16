@@ -2,11 +2,13 @@
 Configuration screen for physical scoreboard/display devices (LED boards, TV graphics, etc.) — this is where a display is added and set up, distinct from [Timing/Scoring hardware](Timing_Scoring-hardware.md) which covers timing and scoring device connections.
 
 ##Toolbar
+
 - **Delete Display** — deletes the currently-selected display's configuration.
 - **◀ / slot number / ▶** — navigates between configured display slots. Up to 16 displays can be configured (slots 1–16); navigating to an empty slot creates a new blank display entry there — this is how a new display is added, there's no separate "Add" button.
 - **Export** / **Import** — saves/loads the whole device configuration (all configured displays) to/from an XML file, for backing up or copying a hardware setup to another installation.
 
 ##Layout
+
 - A list of configured displays (add/select via the toolbar's slot navigator above)
 - **Port** — the connection (serial/network) for the selected display
 - **Settings** — a property grid bound directly to the selected display's driver object, so the fields shown depend entirely on which display type is selected — there's no single fixed field list. See the device list below for what's selectable.

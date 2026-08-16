@@ -1,8 +1,6 @@
 #About this wiki
 This wiki is organised around four kinds of content, following the [Diátaxis](https://diataxis.fr/) framework — each answers a different kind of question, and it's worth knowing which one you're in.
 
-[[_TOC_]]
-
 ##Tutorials
 [Tutorials](../Tutorials.md) are learning-oriented: a linear walkthrough for someone who hasn't run an event in Canoe123 before, taking you from installation through to publishing results. Read a tutorial start to finish, in order.
 

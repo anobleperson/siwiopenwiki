@@ -35,6 +35,7 @@ After pasting, click each column header to assign it a meaning from the dropdown
 If a row's Class value contains "C2", "C 2", or "C-2" **and** the **2nd C2 Name in 2nd row** toggle is on, the importer reads the *next* row's Family Name/Given Name as the second crew member and advances two source rows for that entry. The toggle is a prerequisite — set it before pasting data laid out this way.
 
 ##Paste format notes
+
 - No header row is expected or auto-detected — every pasted row is treated as data; column meaning is assigned manually via the column choosers after pasting.
 - Field delimiter: tab is always respected; semicolon is auto-converted to tab only if no tab is present anywhere in the pasted text; comma is only used if neither tab nor semicolon appears anywhere in the text. Don't mix delimiters within one paste.
 - No CSV quoting is supported — a delimiter character embedded in a field will still split it.

@@ -14,4 +14,3 @@ This page shows and lets you modify event properties, as for handling Bibs relat
 |Descending Bib assignment|Should the Bibs at generation time of start lists assigned in ascending or descending order?|
 |ICF World Cup, Senior WCH?|deprecated|
 
-

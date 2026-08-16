@@ -4,8 +4,6 @@ A guided walkthrough for running your first competition in Canoe123, from instal
 
 If you get stuck partway through, [About This Wiki](../Explanation/About-This-Wiki.md) explains how the four sections of this wiki fit together, so you know where to look next.
 
-[[_TOC_]]
-
 #1. Install Canoe123
 Download the installer from [siwidata.com/#/software](https://siwidata.com/#/software), install it, then apply the latest patch. See [Release Notes](../Release-Notes.md) for what's changed recently — you can install and explore the software before activating a licence, but you'll need one before you can run a real competition (timing devices, most reports, and other features are licence-gated).
 
@@ -19,6 +17,7 @@ From the [main screen](../Canoe123-User-Interface/General.md)'s toolbar, use **N
 
 #4. Fill in event data
 Under **Event → Event Data**, work through the five sub-tabs:
+
 - [Description](../Canoe123-User-Interface/Event/Event-data/Description.md) — title, location, ODF codes if you're feeding Olympic Data Feed exports.
 - [Properties](../Canoe123-User-Interface/Event/Event-data/Properties.md) — discipline, nation/club usage, bib handling, time format. Get these right early: several (Bib Handling, Clubs usage) shape how later screens behave.
 - [Jury & Officials](../Canoe123-User-Interface/Event/Event-data/Jury-&-Officials.md) — your chief judge, for report headers.
@@ -38,6 +37,7 @@ Follow the how-to guide [Set Up Timing and Scoring Hardware](../How-To-Guides/Se
 
 #9. Run your first race
 With hardware connected and a start list built, open **Race & Results** for the unit you're about to run. Athletes appear in [On-Course](../Canoe123-User-Interface/Race-&-Results/On-Course.md) as they start, and their results build up in the [Class Work Area](../Canoe123-User-Interface/Race-&-Results/Class-Work-Area.md) as they finish. Two things will come up on almost every race day:
+
 - A judge's penalty needs entering or correcting gate-by-gate — see [Correct a Gate Penalty](../How-To-Guides/Correct-a-Gate-Penalty.md).
 - A competitor needs a re-run after a fault or interruption — see [Schedule a Re-Run](../How-To-Guides/Schedule-a-Re-Run.md).
 
@@ -51,6 +51,7 @@ For how a race actually moves from Scheduled through to Official (and what each 
 Once a class's results are official, follow [Publish and Close Out Results](../How-To-Guides/Publish-and-Close-Out-Results.md) — printed reports, Live Internet publishing, and the standings/medallist reports that summarise the event.
 
 #Where to go from here
+
 - Something went wrong with a device or the software itself: check the [Log](../Canoe123-User-Interface/Log.md), or [log a reproducible software issue](../Logging-software-issues.md).
 - Running a satellite Canoe123 Terminal for on-course judges: see [Canoe123 Terminal](../Canoe123-Terminal.md).
 - Want to understand *why* something behaves the way it does, not just how to do it: see the [Explanation](../Explanation.md) section.

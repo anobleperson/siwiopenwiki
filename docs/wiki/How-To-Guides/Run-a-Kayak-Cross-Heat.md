@@ -1,8 +1,6 @@
 #How to run a Kayak Cross heat
 Use this for any Kayak Cross unit (Heats, 1/8, 1/4, Semifinals, Finals) — Kayak Cross is multi-boat, head-to-head racing, and uses a different timing panel from the individually-timed [On-Course](../Canoe123-User-Interface/Race-&-Results/On-Course.md) screen used for Canoe Slalom/Wild Water/Rafting.
 
-[[_TOC_]]
-
 ##1. Open the unit
 Select the Kayak Cross unit in **Race & Results** as normal. Canoe123 automatically shows the Kayak Cross timing panel in place of the standard On-Course panel, because the unit's discipline is one of the Kayak Cross heat formats — see [Schedule → Kayak Cross](../Canoe123-User-Interface/Event/Schedule/Kayak-Cross.md) for the supported progression paths (Time Trial → Heats → Quarterfinals → Semifinals → Final).
 

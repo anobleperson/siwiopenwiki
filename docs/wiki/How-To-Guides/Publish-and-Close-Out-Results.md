@@ -1,8 +1,6 @@
 #How to publish and close out results
 Use this once a class's results are ready to go out — printed, published online, and rolled up into event-level standings.
 
-[[_TOC_]]
-
 ##1. Set the status to Official
 On the [Class Work Area](../Canoe123-User-Interface/Race-&-Results/Class-Work-Area.md) toolbar, set **Status:** to **Official** once you're satisfied the results are correct and complete (no unresolved [missing bibs](Handle-a-Missing-Bib.md), all penalties entered). Official results are locked against further changes — if you need to change something afterwards, you'll set the status to **Revised** instead. See [Race Status and the Results Pipeline](../Explanation/Race-Status-and-the-Results-Pipeline.md).
 
@@ -14,6 +12,7 @@ If your event is publishing live results, use the **Live Internet** dropdown on 
 
 ##4. Roll up team, nation/club, and point-table results
 If your event needs these:
+
 - [Team Results](../Canoe123-User-Interface/Race-&-Results/Team-Results.md) — calculates team results from the individual results of checked competitions/classes, using whatever averaging/summing rule and point table you configure.
 - [Nation/Club results](../Canoe123-User-Interface/Extra/Nation_Club-results.md) — a similar but separate calculation, grouped by nation or club rather than by team roster.
 - [Point tables](../Canoe123-User-Interface/Extra/Point-tables.md) — the formula tables that convert times into points, if either of the above use points rather than raw times.

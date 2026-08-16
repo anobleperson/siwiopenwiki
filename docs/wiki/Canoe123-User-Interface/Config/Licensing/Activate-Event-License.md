@@ -1,6 +1,7 @@
 Entering the `Customer Code` and the `Token` will activate canoe123.
 
 ##Fields
+
 - **Customer Code**
 - **Token**
 - **Activate Token** button

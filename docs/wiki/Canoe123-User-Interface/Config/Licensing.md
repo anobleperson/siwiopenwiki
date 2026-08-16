@@ -3,6 +3,7 @@ Activations are active 10 days before first competition day and 2 days after the
 The requesting for activation tokens and the activation itself can be handled by users after applying for a user registration. see [New Customer](Licensing/New-Customer.md)
 
 ##Sub-pages
+
 - [Current Event License](Licensing/Current-Event-License.md) — view the currently active license and its details
 - [Activate Event License](Licensing/Activate-Event-License.md) — activate a token on this computer
 - [Forgotten Password](Licensing/Forgotten-Password.md) — request a password reset

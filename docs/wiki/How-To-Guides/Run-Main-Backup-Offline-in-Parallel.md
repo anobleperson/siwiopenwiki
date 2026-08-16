@@ -1,8 +1,6 @@
 #How to run Main, Backup, and Offline Canoe123 instances in parallel
 Use this for larger events where you want a backup machine ready to take over, and/or a separate machine generating reports without touching the live race operation.
 
-[[_TOC_]]
-
 ##1. Understand the three roles
 Each Canoe123 installation runs as one of **Main**, **Backup**, or **Offline** — shown in the [main screen's status bar](../Canoe123-User-Interface/General.md). Main is the instance actually running the race (timing/scoring devices connected to it). Backup and Offline both pick up Main's data through the same shared-file mechanism described in steps 2–4 below — Offline is for generating reports/printouts without touching the live event; Backup is intended to be ready to take over.
 

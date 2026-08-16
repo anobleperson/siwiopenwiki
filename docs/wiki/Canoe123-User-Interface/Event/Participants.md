@@ -2,6 +2,7 @@
 The list of individual entries for the event, shown in the Participants tab. This same grid is also used for [Teams](Teams.md) (just filtered differently) and for the [Import](Import.md) workflow's final destination.
 
 ##Layout
+
 - Main grid of participants, with a details/properties sub-grid for the highlighted entry.
 - An **Archive** side-panel — not a holding area for removed participants, but a tool for importing athlete records from an external archive file, either downloaded from the ICF web service or opened from a local file; toggled open with the **Archive** button. See **Archive panel** below.
 

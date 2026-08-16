@@ -1,8 +1,6 @@
 #How to customize a report in the Report Designer
 Use this to change the layout of a printed report — adding a logo, moving columns, adjusting what appears — rather than living with the default layout.
 
-[[_TOC_]]
-
 ##1. Find the report
 Go to **Config → Report Designer**. The list shown depends on your [Customization](../Canoe123-User-Interface/Config/Customization.md) setting — a different customization can show a different (or shorter) set of reports, so if you can't find a report you expect, check that setting first.
 

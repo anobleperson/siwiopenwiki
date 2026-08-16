@@ -3,6 +3,7 @@ The main Canoe123 window is the central screen used to run an event — the Conf
 
 ##Welcome tab
 The tab shown when Canoe123 starts (before/alongside opening an event):
+
 - Canoe123 logo.
 - **Software Version** — shown in red text.
 - **Licence** — the licensing/activation panel — see [Licensing](Config/Licensing.md).

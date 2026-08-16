@@ -1,8 +1,6 @@
 #How to activate Canoe123 on a new computer
 Use this when you need Canoe123 licensed and running on a computer for an upcoming competition — either because it's a fresh install, or because a token has already been created for the event and you just need to add this computer to it.
 
-[[_TOC_]]
-
 ##1. Do you already have a token for this event?
 A single activation token covers one event (10 days before the first competition day to 2 days after the last, up to 6 competition days) and can be activated on up to 10 computers. Before creating a new one, check whether your organisation already has a token for this event — reusing it saves an activation slot.
 

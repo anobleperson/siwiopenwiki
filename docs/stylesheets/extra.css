@@ -1,0 +1,14 @@
+/* Hand-maintained. Survives scripts/sync_wiki.py (which only touches
+   docs/wiki, docs/attachments, docs/index.md). */
+
+/* Material renders every image as a centered block by default, which is
+   right for full screenshots but wrong for small UI icons embedded mid
+   sentence (source wiki authored for Azure DevOps' more lenient inline
+   rendering). Pages opt in per-image with `![...](...){: .inline-icon }`. */
+.md-typeset img.inline-icon {
+  display: inline;
+  height: 1.2em;
+  width: auto;
+  vertical-align: text-bottom;
+  margin: 0 0.15em;
+}

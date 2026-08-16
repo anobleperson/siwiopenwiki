@@ -1,8 +1,6 @@
 #How to set up and use Canoe123 Terminal
 Use this to let judges or officials enter/view penalties from trackside on a tablet or laptop, instead of everyone working from the main Canoe123 machine.
 
-[[_TOC_]]
-
 ##1. Enable an interface on the Canoe123 side
 Go to **Config → Settings → Viewer** and choose an interface: **UDP Broadcast** (not routable — Canoe123 and every terminal have to be on the same physical network segment) or **TCP Server** (Canoe123 acts as a server, terminals connect to it directly — you'd typically run one for Main and one for Backup). This is what actually starts Canoe123 sending data out. See [Viewer](../Canoe123-User-Interface/Config/Settings/Viewer.md).
 
@@ -14,6 +12,7 @@ In Canoe123 Terminal's communication settings, pick the same connection type you
 
 ##4. Choose which functionality this terminal offers
 Under the terminal's functionality settings, turn on whichever of these this particular device/judge needs:
+
 - **On Course Penalty Input** — lets penalties be entered on course. Requires the scoring input method in Canoe123 to be set accordingly (see [Set Up Timing and Scoring Hardware](Set-Up-Timing-and-Scoring-Hardware.md)), and port **27334** open in the firewall.
 - **Timing Controls and adding...** — adds the same on-course controls as Canoe123 itself: put a competitor on/off course, clear impulses.
 - **Show Timing Impulses History** — additionally shows the impulse history, with the ability to (re)assign impulses to competitors.

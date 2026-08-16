@@ -1,10 +1,9 @@
 #How to build a start list
 Use this once your classes and schedule exist, to get real competitors into a race unit with bibs and start times assigned.
 
-[[_TOC_]]
-
 ##1. Get participants into the system
 You have three options, and can mix them:
+
 - **Enter them by hand** under **Event → Participants** — see [Participants](../Canoe123-User-Interface/Event/Participants.md).
 - **Import from ICF** using the **Import Entries from ICF** button on the Participants toolbar.
 - **Paste from a spreadsheet** under **Event → Import** — paste data from a federation's spreadsheet into the grid, use the **Column Tools** dropdown to clean it up (case transforms, splitting on spaces, filling empty cells), then either **Save to Participants** (start list generated later) or **Save to Start List** (generates it immediately). See [Import](../Canoe123-User-Interface/Event/Import.md).

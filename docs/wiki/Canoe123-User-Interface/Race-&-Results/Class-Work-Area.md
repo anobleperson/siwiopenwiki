@@ -2,6 +2,7 @@
 The work area for a single class's competitors — this is what's normally shown for the class currently being run, separated into Run 1 and Run 2. This is a results grid with its own toolbar above it, in the lower panel of the Race screen. The [Re-Run wizard](Re-Run.md) and [Gate Editor](Gate-Editor.md) share this same panel space and overlay it when opened.
 
 ##Behaviour
+
 - All competitors in the highlighted class are displayed here.
 - Once a competitor comes off the course, their result updates in the work area automatically.
 - **Daytimes** toggle shows the actual clock impulses (raw times) rather than computed results.

@@ -1,8 +1,6 @@
 #How to correct a gate penalty
 Use this whenever a judge's gate-by-gate penalty call needs entering or fixing, instead of typing a single total penalty number.
 
-[[_TOC_]]
-
 ##1. Open the Gate Editor
 In the [Class Work Area](../Canoe123-User-Interface/Race-&-Results/Class-Work-Area.md) results grid, start editing the competitor's **Pen** (total penalty), **Last clean gate**, or **NrFlt** (number of faulted gates) cell — editing any of these three columns pops the Gate Editor open automatically, positioned under the cell, with the cursor already on the first empty gate. (It won't open if the unit is locked/read-only — check the unit's status first.)
 

@@ -1,8 +1,6 @@
 #How progression formats work
 Canoe123 doesn't hardcode "Heat → Semifinal → Final" as a single fixed pipeline. Understanding the general model makes it much easier to read the per-discipline format tables on the Schedule sub-pages, and to bend a standard format to an unusual event.
 
-[[_TOC_]]
-
 ##The core idea: each phase looks backward for its startlist
 When you generate a start list for a phase (say, a Final), Canoe123 searches for the most recent existing phase result for the same class — a Semifinal, or a Heat run, whichever applies — and builds the new start list from whoever qualified out of it. This is why the order you build things in matters: a later phase's start list generation depends on an earlier phase already having a result.
 
@@ -11,6 +9,7 @@ Where a phase's table (on the discipline-specific Schedule sub-pages) shows a "Q
 
 ##Every discipline has its own supported paths
 The exact sequence of phases differs by discipline — see the relevant Schedule sub-page for the full table of supported combinations, top to bottom in progression order:
+
 - [Canoe Slalom](../Canoe123-User-Interface/Event/Schedule/Canoe-Slalom.md) — several supported paths, from the simple current ICF Heat+Final format up through older two-run, direct-qualification, and team-run formats.
 - [Kayak Cross](../Canoe123-User-Interface/Event/Schedule/Kayak-Cross.md) — Time Trial → Heats → Quarterfinals → Semifinals → Final, or a French variant with two Time Trial runs.
 - [Wild Water](../Canoe123-User-Interface/Event/Schedule/Wild-Water.md) — its own Heat1+Heat2+Final format, plus a classic single-run race and team sprint; Canoe Slalom's formats can also be reused here.

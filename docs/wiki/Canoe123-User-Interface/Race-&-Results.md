@@ -5,13 +5,13 @@
 ##Advanced Startclock
 The advanced startclock is available for models ST and Alge ASC3. 
 This setting is activated in Settings->Race&Results see ([Settings Race & Results](Config/Settings/Race-&-Results.md)) 
-![image.png](../../attachments/image-abf1802a-2d2e-4811-b120-803ff0d34484.png)
+![image.png](../../attachments/image-abf1802a-2d2e-4811-b120-803ff0d34484.png){: .inline-icon }
 The Advanced Startclock shows the actual bib number to start, the name of the competitor, the countdown in seconds, the 2 next bib numbers to start and has other options.
 
 |**option**|**description**|
 |--|--|
 |Autocourse|If this option is set athletes are put on course automatically **10 seconds** before their start time (confirmed via source, resolving the earlier "5 seconds" conflict — see the note below). This is the same single setting referenced on [On-Course](Race-&-Results/On-Course.md)'s AutoCourse/Auto Remove section — the Advanced Startclock panel and the race screen's On-Course panel both read/show the state of one setting, not two independent countdowns.|
-|Start Stop|The clock output can be stopped, no countdown etc. The normal procedure would be: STOP, agree on a delay with officials, reset the clock ![image.png](../../attachments/image-446a58be-67dc-4470-add9-d9630671429a.png), START|
+|Start Stop|The clock output can be stopped, no countdown etc. The normal procedure would be: STOP, agree on a delay with officials, reset the clock ![image.png](../../attachments/image-446a58be-67dc-4470-add9-d9630671429a.png){: .inline-icon }, START|
 |Delay|The delay is added to the starttime of the next to starting competitor. This is used after a race is stopped to adjust all startlist times on the fly to the desired new starttime (without altering the startlists themself), the delay is entered in minutes/seconds `mm:ss` and after a reset the new starttime is shown.|
 |Reset|This button rereads all data and shows the actual data who/when to start.|
 

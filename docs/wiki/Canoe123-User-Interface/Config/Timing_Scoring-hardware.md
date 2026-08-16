@@ -2,6 +2,7 @@
 This screen (Config → Timing/Scoring hardware) has two sections: **Scoring** and **Timing**.
 
 ##Scoring
+
 - **Port** — the connection for the scoring input (serial or network).
 - **Properties grid** — a property grid bound directly to the selected scoring device's driver object, so the fields shown are whatever that specific device type exposes — there's no single fixed field list. See the device list below for what's selectable.
 - **Init Scoring Devices** button — (re)initializes the connected scoring device(s).
@@ -19,6 +20,7 @@ This screen (Config → Timing/Scoring hardware) has two sections: **Scoring** a
 This is where the choice referenced in the terminal how-to guide (see [Canoe123 Terminal](../../Canoe123-Terminal.md)) — normally "Canoe123 Terminal on Networked PC" — is set.
 
 ##Timing
+
 - **Port** — the connection for the timing device.
 - **Timer type** — selects which timing device/brand is in use. The on-screen options are:
 

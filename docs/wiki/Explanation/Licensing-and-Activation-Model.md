@@ -1,8 +1,6 @@
 #Licensing and activation model
 How Canoe123's licensing actually works under the hood, and why it behaves the way it does on screen.
 
-[[_TOC_]]
-
 ##A licence is a token, scoped to one event
 Creating a licence (**Config → Licensing → Create New Event License**) produces a **token** tied to a specific event description, place, and date window. The window is always the same shape: it opens 10 days before the first competition day and closes 2 days after the last, with a maximum of 6 competition days. This is why the event description and dates matter so much when creating a token — get them wrong and the licence covers the wrong window, or the wrong event entirely (each event needs a unique description).
 
@@ -18,6 +16,7 @@ This has a practical consequence for event planning: if you're running Main + Ba
 
 ##What actually breaks without a valid licence
 Running without an active licence (never activated, or expired) doesn't stop Canoe123 outright — but it quietly disables the features that matter most on race day:
+
 - Provisional start lists can still be generated.
 - Athlete names are hidden in reports.
 - Timing devices won't filter photocells.

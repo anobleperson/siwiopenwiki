@@ -1,8 +1,6 @@
 #How to set up timing and scoring hardware
 Use this before race day to get Canoe123 talking to your timing device (start/finish beam) and your scoring input device (how gate penalties get into the system), and, if you're using them, physical scoreboards.
 
-[[_TOC_]]
-
 ##1. Configure the timing device
 Go to **Config → Timing/Scoring hardware**, **Timing** section. Set the **Port** for the connection, and pick your **Timer type** from the device list (ALGE TIMER S4, ALGE TDC 4000/800x, MICROGATE REI2, Tag Heuer models, and others — see [Timing/Scoring hardware](../Canoe123-User-Interface/Config/Timing_Scoring-hardware.md) for the full list of supported devices). If you're using a Timy, use the **Sync (Timy)** panel to synchronise its clock before racing starts. Set up the **Channels grid** to map your physical start/finish beams to their function — this is what lets the [On-Course](../Canoe123-User-Interface/Race-&-Results/On-Course.md) timing log make sense of incoming impulses.
 

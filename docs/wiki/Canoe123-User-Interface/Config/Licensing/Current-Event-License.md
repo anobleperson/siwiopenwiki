@@ -16,5 +16,6 @@ This information is also shown after the startup of canoe123 (a separate, parall
 |Live Internet URI|The event's live-results URL (`https://siwidata.com/canoe123/live?SessionKey=...`) — built directly from the SessionKey above. This value also feeds the [Live Internet settings tab](../Settings/Live-Internet.md)'s display automatically.|
 
 A red warning line appears above these fields (hidden the rest of the time) if there's a problem:
+
 - **"!!! NOT LICENSED FOR TODAY !!!"** — the current date falls outside the license's validity window.
 - **"!!! INCORRECT SYSTEM DATE !!!"** — the PC's system clock looks wrong/invalid, so validity can't be properly checked.

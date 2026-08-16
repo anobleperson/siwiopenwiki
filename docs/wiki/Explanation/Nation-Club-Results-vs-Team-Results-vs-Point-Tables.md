@@ -1,8 +1,6 @@
 #Nation/Club results vs. Team Results vs. Point tables
 Three screens that all sound like they're about "team scoring," and are genuinely related, but answer different questions.
 
-[[_TOC_]]
-
 ##Point tables: the shared conversion mechanism, not a result
 [Point tables](../Canoe123-User-Interface/Extra/Point-tables.md) are editable, formula-based scoring tables — each has a description, a type, and a formula that converts a result (typically a time) into points. A point table isn't a result by itself; it's a building block that other calculations can optionally use, selected via a point table assigned to the competitor.
 

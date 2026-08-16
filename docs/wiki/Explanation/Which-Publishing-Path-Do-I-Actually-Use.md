@@ -1,8 +1,6 @@
 #Which publishing path do I actually use?
 The main toolbar has four different-looking ways to get results out of Canoe123: **Live Internet**, **Traditional Live Internet**, **CIS**, and **Web Scoring**. They sound similar, but they're in four very different states.
 
-[[_TOC_]]
-
 ##Live Internet — current
 This is the live publishing path to use for a new event. It's tied to your [licence](../Canoe123-User-Interface/Config/Licensing/Current-Event-License.md) (Live Internet is a licensed feature), configured under [Config → Settings → Live Internet](../Canoe123-User-Interface/Config/Settings/Live-Internet.md), and started/stopped from the **Live Internet ▾** dropdown on the [main toolbar](../Canoe123-User-Interface/General.md) (Init Live Internet / Shutdown Live Internet / Update Complete Data / Reindex Printed Reports). See [Publish Results Live](../How-To-Guides/Publish-Results-Live.md) for the steps.
 

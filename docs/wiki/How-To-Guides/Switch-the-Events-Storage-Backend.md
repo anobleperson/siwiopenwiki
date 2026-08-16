@@ -1,10 +1,9 @@
 #How to switch the event's storage backend
 Use this if you need to move an event's data off the default XML file and onto a shared SQL database server (or back again).
 
-[[_TOC_]]
-
 ##1. Know what you're choosing between
 Go to **Config → Customization**, **Storage** group. Two options:
+
 - **In Event files (*.xml)** — the default. The event's data lives in its own XML file, same as any normal Canoe123 event.
 - **On a Database Server** — the event's data is kept on a SQL database server instead, reached over the network.
 

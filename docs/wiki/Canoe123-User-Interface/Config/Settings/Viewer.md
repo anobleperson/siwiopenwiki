@@ -6,4 +6,3 @@ Setting a interface starts sending/receiving data to clients as **Canoe123 Termi
 |UDP Broadcast|data is send via UDP broadcasts. Canoe123 and the client have to be in the same physical network as this protocol is not routeable|
 |TCP Server|Canoe123 is acting as a TCP server and clients can connect to get/send data|
 
-

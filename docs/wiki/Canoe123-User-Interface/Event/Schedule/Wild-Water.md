@@ -4,7 +4,6 @@ There are supported progression paths, but still some other combinations could s
 Setting a custom title a certain format could be used hiddenly, so a Heat+semifinal could be used for a Heat+Final format, renaming the semifinal, with the progression format of Heat+semifinal. Another example is , to use a semifinal+final progression system, renaming the semifinal as Heat run. 
 
 Here the supported paths of the discipline combinations, top to bottom is progression order.
-[[_TOC_]]
 
 #info, for schedulereport informations
 |**discipline**|**description**|**Qualifier number to be set on**|**options**|

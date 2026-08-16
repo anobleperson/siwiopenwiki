@@ -1,10 +1,9 @@
 #Timing the start: AutoCourse and the start clock
 How competitors actually get "put on course" at the start line, and how the different start-clock-related settings relate to each other.
 
-[[_TOC_]]
-
 ##There's one AutoCourse setting, surfaced in three places
 Canoe123 has a single checkbox, labelled **AutoCourse**, controlling whether the next competitor is put on course automatically as their start time approaches. It shows up, and can be toggled, from more than one screen — but it's the same underlying setting everywhere:
+
 - The **AutoCourse** toggle on the [On-Course](../Canoe123-User-Interface/Race-&-Results/On-Course.md) panel.
 - The **Autocourse** row of the Advanced Startclock panel on the [Race & Results](../Canoe123-User-Interface/Race-&-Results.md) page.
 - The underlying option surfaced on [Config → Settings → Race & Results](../Canoe123-User-Interface/Config/Settings/Race-&-Results.md).

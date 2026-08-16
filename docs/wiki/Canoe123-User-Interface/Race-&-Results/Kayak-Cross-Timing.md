@@ -14,6 +14,7 @@ Clicking a lane panel records that boat as finishing in the next finish position
 
 ##Per-lane buttons
 For each lane (Red/Green/Blue/Yellow) there is one **RAL** button and one **DNF** button:
+
 - **RAL** — marks that lane's boat with status `RAL` (a Kayak Cross relegation-style penalty status, distinct from a full disqualification).
 - **DNF** — marks that lane's boat as Did Not Finish.
 
@@ -22,6 +23,7 @@ For each lane (Red/Green/Blue/Yellow) there is one **RAL** button and one **DNF*
 In final ranking, `RAL` boats are placed **after** everyone with a valid finish time, but **ahead of** `DNF`/`DSQ`/`DNS` — reflecting the ICF rule that a fouling crew is sent to the back of the finishers rather than disqualified outright, so it still ranks ahead of boats that didn't finish or start.
 
 ##Heat controls
+
 - **Set Heat to Course** — loads the selected heat's boats onto the on-course grid in start order and resets the finish counter, ready to time the heat.
 - **Reset Heat Result** — clears the entire heat's results (status, time, rank, penalties, gates, qualified flag) and resets the finish counter back to 0, so the heat can be re-run from scratch.
 - **Clear Course** — clears the on-course grid entirely (shared with the standard On-Course panel's clear function).

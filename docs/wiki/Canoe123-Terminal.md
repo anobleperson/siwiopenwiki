@@ -3,8 +3,6 @@
 The **Canoe123 Terminal** can be used to view/enter/change penalties on course or in a race.
 ![image.png](../attachments/image-31c5b642-3d50-4101-bc47-c835ec4b4ca9.png)
 
-[[_TOC_]]
-
 #Download and Setup
 https://siwidata.com/#/software
 The zip archive has to be unpacked in a folder. Make sure that files are not blocked if coming from an internet source.
@@ -21,7 +19,7 @@ The status bar shows informations if the **Canoe123 Terminal** is connected to t
 ![image.png](../attachments/image-74036938-41f0-4bbe-a708-a43602e22f49.png)
 
 #Configuration
-**Canoe123** has to be configured ![image.png](../attachments/image-d17bc49b-176a-4fc9-bece-3954598eb5c1.png) so that data is send out (to Canoe123 Terminals). Depending on the configuration of **Canoe123 Terminal** the appearance may vary to allow different functions (Menu buttons, data panes etc.)
+**Canoe123** has to be configured ![image.png](../attachments/image-d17bc49b-176a-4fc9-bece-3954598eb5c1.png){: .inline-icon } so that data is send out (to Canoe123 Terminals). Depending on the configuration of **Canoe123 Terminal** the appearance may vary to allow different functions (Menu buttons, data panes etc.)
 ![image.png](../attachments/image-077a25c0-8506-44d4-9637-b262de5ea85c.png)
 
 ##Canoe123
@@ -47,10 +45,9 @@ see [Canoe123 settings](Canoe123-Terminal.md#canoe123)
 
 |**Feature**|**description**||
 |--|--|--|
-|`On Course Penalty Input`|On course Penalties can be entered, the input method/device in Canoe123 has to be set to ![image.png](../attachments/image-18b2e8d3-d323-41fa-a76b-5b13f6f55cde.png) Port 27334 as to be open in the firewall|![image.png](../attachments/image-264ef467-010b-4ed7-a5dd-0c61e91eb56d.png)|
+|`On Course Penalty Input`|On course Penalties can be entered, the input method/device in Canoe123 has to be set to ![image.png](../attachments/image-18b2e8d3-d323-41fa-a76b-5b13f6f55cde.png){: .inline-icon } Port 27334 as to be open in the firewall|![image.png](../attachments/image-264ef467-010b-4ed7-a5dd-0c61e91eb56d.png)|
 |`Timing Controls and adding..`|The timing controls as in Canoe123 are added. Competitors can be put on course, removed and taken off from course, impluses can be cleared, see also next feature|![image.png](../attachments/image-9de8ef4b-c7f6-45d5-a826-87c96bd3ac32.png)|
 |`Show Timing Impulses History`|Additionally to the previous feature you see also the timing impluse history and those impluses can be (re)assigned to competitors on course|![image.png](../attachments/image-e4750881-31eb-4711-8e62-e68f845423b5.png)|
 |`Penalty Control Screen`|This feature shows all races not yet official and all penalties of the competitors of a selected race. see also next feature|![image.png](../attachments/image-bdd0936d-45cf-4f27-88ff-2a059c5eaa23.png)|
 |`Allow unrestricted Penalty Editing`|In combination with the previous feature also editing of the penalties already in the system are allowed.||
-
 

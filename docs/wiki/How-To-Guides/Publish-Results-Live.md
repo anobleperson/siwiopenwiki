@@ -1,8 +1,6 @@
 #How to publish results live
 Use this to get results flowing to the current Live Internet publishing system while your event is running. If you're not sure whether Live Internet is the right publishing path for your event, read [Which Publishing Path Do I Actually Use](../Explanation/Which-Publishing-Path-Do-I-Actually-Use.md) first.
 
-[[_TOC_]]
-
 ##1. Confirm your licence covers it
 Live Internet is a licensed feature. Check **Config → Licensing → Current Event License** — if it's included, you'll also see a **Live Internet SessionKey** and **Live Internet URI** listed there. See [Current Event License](../Canoe123-User-Interface/Config/Licensing/Current-Event-License.md).
 

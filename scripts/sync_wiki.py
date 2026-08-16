@@ -60,9 +60,15 @@ def find_root_page(source):
 
 
 def copy_content(source):
-    if os.path.exists(DOCS_DIR):
-        shutil.rmtree(DOCS_DIR)
-    os.makedirs(DOCS_DIR)
+    # Only clear the paths we manage. docs/ can also hold hand-maintained
+    # assets (e.g. stylesheets/) that must survive a re-sync.
+    for managed in ("wiki", "attachments", "index.md"):
+        managed_path = os.path.join(DOCS_DIR, managed)
+        if os.path.isdir(managed_path):
+            shutil.rmtree(managed_path)
+        elif os.path.exists(managed_path):
+            os.remove(managed_path)
+    os.makedirs(DOCS_DIR, exist_ok=True)
 
     attachments_src = os.path.join(source, ".attachments")
     if os.path.isdir(attachments_src):

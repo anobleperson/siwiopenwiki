@@ -3,6 +3,7 @@ The application log viewer. Split into a list of log entries (left) and the full
 
 ##Filters
 Toolbar toggles to filter what's shown:
+
 - **Messages** — general log messages
 - **Errors** — error entries
 - **Device Input** — raw input received from connected devices (timing/scoring/display)

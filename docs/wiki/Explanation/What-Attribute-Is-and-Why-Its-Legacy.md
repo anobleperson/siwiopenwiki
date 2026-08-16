@@ -1,8 +1,6 @@
 #What "Attribute" is, and why it's legacy
 Two menu items — Event → **Attribute filters** and Race & Results → **Results by Attribute** — both refer to the same underlying, mostly-retired concept.
 
-[[_TOC_]]
-
 ##What an Attribute actually is
 An Attribute is a row in a small data table: an ID, a description, and an entry fee. Attributes can be assigned to a schedule item, and the idea was to let you filter or report on results grouped by that assignment — for example, if different entry-fee categories within one class needed to be tracked or reported separately.
 

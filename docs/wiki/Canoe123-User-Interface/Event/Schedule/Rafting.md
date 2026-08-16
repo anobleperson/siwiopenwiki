@@ -6,7 +6,6 @@ There are supported progression paths, but still some other combinations could s
 Setting a custom title at the Time Trials a Kayak Cross Individual race is obtained. 
 
 Here the supported paths of the discipline combinations, top to bottom is progression order.
-[[_TOC_]]
 
 #**info**, for schedulereport informations
 |**discipline**|**description**|**Qualifier number to be set on**|**options**|

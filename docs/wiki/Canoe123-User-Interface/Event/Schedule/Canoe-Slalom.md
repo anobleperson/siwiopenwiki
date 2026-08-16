@@ -5,8 +5,6 @@ Setting a custom title a certain format could be used hiddenly, so a Heat+semifi
 
 Here the supported paths of the discipline combinations, top to bottom is progression order.
 
-[[_TOC_]]
-
 #info, for schedulereport informations
 |**discipline**|**description**|**Qualifier number to be set on**|**options**|
 |--|--|--|--|
@@ -94,5 +92,4 @@ There is only one startlist (same startorder for second run), the 2 runs have th
 |--|--|--|--|
 |Teams 1st Run|A single run, which result is incorporated into run 2|||
 |Teams 2nd Run|A single run, calculating a overall result selecting the better run of run1 and run 2|||
-
 

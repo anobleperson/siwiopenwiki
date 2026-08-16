@@ -7,6 +7,7 @@ The Gate Editor pops up only when you start editing one of three columns in the 
 It appears positioned directly under the cell you were editing, sized to fit its rows, and takes focus immediately with the cursor placed on the first empty gate cell (so you can just start typing penalty codes left to right).
 
 ##Layout
+
 - **Individual race:** one row, one column per gate on the course (up to 30 gate columns exist in the grid, but only as many are shown/unhidden as the course actually has — see [Course Data](../Event/Event-data/Course-Data.md)).
 - **Team race:** four rows — a combined **Team total** row plus one row each for the three team members. Editing a member's gate automatically sums that gate across the three members back into the team row, so the combined total stays correct without having to edit it directly.
 

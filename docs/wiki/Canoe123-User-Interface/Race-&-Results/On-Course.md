@@ -2,6 +2,7 @@
 The on-course work space, where paddlers currently on the course are tracked between start and finish.
 
 ##Adding/removing paddlers
+
 - Manual entry point for putting a paddler on-course by hand.
 - Remove the highlighted paddler from the course.
 - **Out** — a drop-down list of ways to remove a paddler from the course.
@@ -9,16 +10,19 @@ The on-course work space, where paddlers currently on the course are tracked bet
 
 ##Timing log
 Access to the timing log of all impulses recorded from the Timy (timing device) — this log and its grid are reached from this screen rather than being a separate one. Two actions on a selected impulse:
+
 - **Recover Impulse** — reassign a raw impulse to a paddler's on-course record (e.g. picking the correct one when a double-touch on the beam produced two impulses and the wrong one was used).
 - **Delete Impulse** — remove a timing impulse from a paddler on course.
 
 ##Start clock / AutoCourse
+
 - **AutoCourse** — when checked, the next paddler is automatically put on course 10 seconds before their scheduled start time. (This is the same setting surfaced in [Config → Settings → Race & Results](../Config/Settings/Race-&-Results.md).)
 - Shows the next paddler due to start (bib, name, country, countdown), plus the next two paddlers to follow.
 - **Start/Stop** — checked stops the countdown for the current paddler; unchecked restarts it from the scheduled time.
 - **Delay** — inserts a delay (e.g. `5:00`) to the scheduled time; works together with Start/Stop.
 
 ##What's shown for paddlers on course
+
 - Paddlers currently paddling on course, with start time recorded.
 - Paddlers still waiting for impulses (clock running).
 - Penalties, as they come in from the field of play via scoring devices.
@@ -31,6 +35,7 @@ This is **advisory only** — nothing blocks the run, save, or timing process ba
 
 ##Other toolbar actions
 The full set of toolbar buttons — not all covered in the training manual:
+
 - **Reset Terminals** — resets connected scoring terminals.
 - **Checklist** — print/access the checklist (same feature referenced in [Class Work Area](Class-Work-Area.md)).
 - **Trigger Reviews (REV)**, **SmartPush Triggers (TRIG)**, **SmartPush (SMARTPUSH)** — three toggles that only do anything when the event's configured scoring device is a SmartPush unit; they're silently ignored otherwise. **SmartPush** turns on accepting scores pushed directly from the device (it will only switch on while a race session is Active — otherwise it logs "SmartPush can be only enabled if Session is ACTIVE" and un-checks itself). **SmartPush Triggers** and **Trigger Reviews** each toggle a related device setting — exact on-device behaviour of those two isn't fully documented, only that they're passed straight through to the SmartPush driver.
