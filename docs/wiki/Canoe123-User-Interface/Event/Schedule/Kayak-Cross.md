@@ -3,6 +3,8 @@ To be very flexible the algorithm searches for related disciplines of the same c
 There are supported progression paths, but still some other combinations could still run with some workarounds (cfreating a startlist of a heat phase manually etc.).
 Setting a custom title at the Time Trials a Kayak Cross Individual race is obtained. 
 
+> **Note:** the Time Trial only marks qualifiers if a Heats, Quarterfinals or Semifinals row exists for the **same class**. A Time Trial followed directly by a Final qualifies nobody. Generating the first bracket round also gives every qualifier a **new bib equal to their seed**. See [Set Up a Kayak Cross Event](../../../How-To-Guides/Set-Up-a-Kayak-Cross-Event.md).
+
 Here the supported paths of the discipline combinations, top to bottom is progression order.
 
 #**info**, for schedulereport informations

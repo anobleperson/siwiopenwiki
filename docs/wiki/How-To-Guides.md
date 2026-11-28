@@ -8,12 +8,16 @@ Task-oriented guides for a specific job you already know you need to do. If you'
 - [Set Up and Use Canoe123 Terminal](How-To-Guides/Set-Up-and-Use-Canoe123-Terminal.md)
 - [Switch the Event's Storage Backend](How-To-Guides/Switch-the-Events-Storage-Backend.md)
 - [Run Main, Backup, and Offline in Parallel](How-To-Guides/Run-Main-Backup-Offline-in-Parallel.md)
+- [Import C2 Crews](How-To-Guides/Import-C2-Crews.md)
+- [Import Teams](How-To-Guides/Import-Teams.md)
 - [Build a Start List](How-To-Guides/Build-a-Start-List.md)
 - [Bulk-Build a Schedule](How-To-Guides/Bulk-Build-a-Schedule.md)
+- [Set Up a Kayak Cross Event](How-To-Guides/Set-Up-a-Kayak-Cross-Event.md)
 
 ##During a race
 
 - [Run a Kayak Cross Heat](How-To-Guides/Run-a-Kayak-Cross-Heat.md)
+- [Move the Start or Finish Clock to Another Paddler](How-To-Guides/Move-the-Start-or-Finish-Clock.md)
 - [Correct a Gate Penalty](How-To-Guides/Correct-a-Gate-Penalty.md)
 - [Schedule a Re-Run](How-To-Guides/Schedule-a-Re-Run.md)
 - [Handle a Missing Bib](How-To-Guides/Handle-a-Missing-Bib.md)

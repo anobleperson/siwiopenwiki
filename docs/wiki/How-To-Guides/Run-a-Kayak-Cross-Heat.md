@@ -1,4 +1,6 @@
 #How to run a Kayak Cross heat
+Setting up the schedule first? See [Set Up a Kayak Cross Event](Set-Up-a-Kayak-Cross-Event.md), which covers qualification and the bib renumbering at the first bracket round.
+
 Use this for any Kayak Cross unit (Heats, 1/8, 1/4, Semifinals, Finals) — Kayak Cross is multi-boat, head-to-head racing, and uses a different timing panel from the individually-timed [On-Course](../Canoe123-User-Interface/Race-&-Results/On-Course.md) screen used for Canoe Slalom/Wild Water/Rafting.
 
 ##1. Open the unit

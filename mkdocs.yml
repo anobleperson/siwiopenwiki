@@ -72,8 +72,11 @@ nav:
     - Set Up and Use Canoe123 Terminal: wiki/How-To-Guides/Set-Up-and-Use-Canoe123-Terminal.md
     - "Switch the Event's Storage Backend": wiki/How-To-Guides/Switch-the-Events-Storage-Backend.md
     - Run Main, Backup, and Offline in Parallel: wiki/How-To-Guides/Run-Main-Backup-Offline-in-Parallel.md
+    - Import C2 Crews: wiki/How-To-Guides/Import-C2-Crews.md
+    - Import Teams: wiki/How-To-Guides/Import-Teams.md
     - Build a Start List: wiki/How-To-Guides/Build-a-Start-List.md
     - Bulk-Build a Schedule: wiki/How-To-Guides/Bulk-Build-a-Schedule.md
+    - Set Up a Kayak Cross Event: wiki/How-To-Guides/Set-Up-a-Kayak-Cross-Event.md
     - Run a Kayak Cross Heat: wiki/How-To-Guides/Run-a-Kayak-Cross-Heat.md
     - Correct a Gate Penalty: wiki/How-To-Guides/Correct-a-Gate-Penalty.md
     - Schedule a Re-Run: wiki/How-To-Guides/Schedule-a-Re-Run.md

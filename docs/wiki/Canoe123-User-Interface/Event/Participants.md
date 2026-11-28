@@ -23,8 +23,8 @@ If no archive is loaded yet, the panel shows a message prompting you to use "Ope
 |Status label|Shows participant status/count.|
 |**Archive**|Shows/hides the Archive side-panel — see **Archive panel** above.|
 |**Tools** ▾|Dropdown: **Build Team Ranking by Average of Member's Ranking**, **Export CSV** — a one-way report export (see note below).|
-|**Import Entries from ICF**|Imports entries directly from the ICF (International Canoe Federation) database.|
+|**Import Entries from ICF**|Despite the name, imports **ODF XML files** (as downloaded from the ICF Sport Data Platform), not a live database. Select both `DT_PARTIC` and `DT_PARTIC_TEAMS` together. It imports individuals and teams for classes that have an ICFEventCode set; existing entries are skipped, not updated. See [Import Teams](../../How-To-Guides/Import-Teams.md).|
 |**Search World Ranking**|Looks up a participant's ICF world ranking.|
 
 ##Export CSV has no matching import
-**Export CSV** (under **Tools**) produces a reporting-oriented CSV (e.g. for opening in Excel) — it is not a backup or round-trip format. There is no import anywhere in Canoe123 that reads this file back in. If you need to get participant/entry data back into Canoe123, use ICF import or another supported import path instead — don't rely on this export as a way to save and restore participant data.
+**Export CSV** (under **Tools**) produces a reporting-oriented CSV (e.g. for opening in Excel) — it is not a backup or round-trip format. There is no import anywhere in Canoe123 that reads this file back in. If you need to get participant/entry data back into Canoe123, use the [Import](Import.md) tab, the ODF import (**Import Entries from ICF**) or another supported import path instead — don't rely on this export as a way to save and restore participant data.
