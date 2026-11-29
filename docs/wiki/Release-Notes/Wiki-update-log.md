@@ -1,5 +1,6 @@
 |**date**|**wikipart**|**notes**|
 |--|--|--|
+|2026 11 29|Course Data, Schedule|How multiple courses work and how each schedule unit is assigned a course number|
 |2026 11 29|Schedule (Wild Water)|Wild Water classes (MWC/WWC, no categories) and JustGo import mapping added|
 |2026 11 08|How-To Guides, Event|Import Teams added; Teams page expanded (team races, timing, scoring); Import, Participants and Data exchange updated with team-import limits, PCE import and the ODF meaning of "Import Entries from ICF"|
 |2026 11 08|How-To Guides|Import C2 Crews added|

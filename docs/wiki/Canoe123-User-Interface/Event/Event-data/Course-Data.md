@@ -5,6 +5,17 @@ The Course Data pane allows the management of different courses.
 The course is used first of all to keep track of penalties an athlete does. Furthermore the course is also triggering timing relevant things (split times). The course section setup is the configuration for Scoring devices as Android App, networked pocket PC etc.).
 One important thing is that all sections must end with a sector hut (![image.png](../../../../attachments/image-11eb3efe-6e8f-422a-b61b-69402e89770c.png)). 
 
+#Multiple courses and which race uses which
+An event can hold more than one course, for example a slalom course and a Kayak Cross course on the same water. Each course has its own number (Course 1, Course 2, ...).
+
+- **Create or switch courses** with the Course # paging in the editor toolbar (previous/current/next). Paging to a number that doesn't exist yet creates a new, empty course with that number.
+- **Assign a course to a race** in the [Schedule](../Schedule/General.md): every schedule row (unit) has a course number column. Enter the number of the course that unit runs on. The course itself doesn't list its races — the link is only made from the schedule side.
+- **Default:** a new schedule row uses course `1`. If you only have one course, you don't need to touch the column.
+- **Which course the editor opens on:** the course of the race that's currently running, or otherwise the next race that hasn't finished yet.
+- **Editing a course** changes it for every unit whose course number matches, so make sure races on different layouts point to different course numbers before changing gates.
+
+Example: slalom heats and finals use course `1`, the Kayak Cross time trial and heats use course `2`. Set the course number to `2` on all the Kayak Cross rows in the schedule.
+
 #Course editor elements
 Summary of a course to verify the setup:
 ![image.png](../../../../attachments/image-8fd3bbce-ba78-4183-bc9d-e5b32ed08183.png)
