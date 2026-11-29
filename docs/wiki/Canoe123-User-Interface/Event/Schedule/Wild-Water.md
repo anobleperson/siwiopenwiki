@@ -39,3 +39,17 @@ Three more disciplines exist that appear to be Wild Water-related (they're assoc
 |Non Stop|Likely a non-stop race variant of Classic Race (name only, not confirmed).|
 |Superfinal|Associated with "2nd Run (Better Run Scored)" — likely a decisive final run in a two-run format (name only, not confirmed).|
 |(unlabeled)|Has no caption anywhere in the app. Associated with Classic Race — possibly a "Team Classic" variant, but this is a guess, not a confirmed fact.|
+
+#Classes for Wild Water races
+**Add ICF default classes** ([Tools](../Classes/Tools.md)) does not add any Wild Water classes, so add them yourself on [Classes](../Classes.md). The Class-Id can be anything; the convention used in the Siwi event templates is:
+
+|**Class-Id**|**Class**|**Long Title**|**categories**|
+|--|--|--|--|
+|MWC|Men's Wildwater|Men's Wildwater|none|
+|WWC|Women's Wildwater|Women's Wildwater|none|
+
+- No age categories are defined, so every paddler races in the open class and the Category is left blank on import. Add categories on [Classes](../Classes.md) if an event needs age results.
+- The same templates also carry `MC2`/`WC2` (same-gender C2) alongside `XC2` (mixed C2), which the ICF default classes don't include.
+
+##Importing Wild Water entries from JustGo
+The Siwi importer (JustGo attendee CSV → Canoe123 participants import) maps a JustGo event entry of **Wildwater Event** (or **Wildwater**) to `MWC`/`WWC` by gender, and **Kayak Cross** to `MX1`/`WX1`. Team events (**K1 Teams Event**, **C1 Teams Event**) are not imported — the team member answers on the JustGo form are free text, so build those teams by hand (see [Import Teams](../../../How-To-Guides/Import-Teams.md)).
